@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>구심점 · 포트폴리오</title>
+    <meta name="description" content="프론트엔드 개발자 구심점의 포트폴리오 웹사이트" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#home">본문으로 건너뛰기</a>
+
+    <header class="site-header" role="banner">
+      <nav class="navbar container" aria-label="주요 내비게이션">
+        <a href="#home" class="logo">AI Agent</a>
+
+        <button id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="primary-navigation" aria-label="메뉴 열기">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+
+        <ul id="primary-navigation" class="nav-links" data-state="closed">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="header-actions">
+          <button id="theme-toggle" class="theme-toggle" aria-label="테마 전환">
+            <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.76 4.84l-1.8-1.79-1.41 1.41 1.79 1.8 1.42-1.42zm10.48 0l1.79-1.79 1.41 1.41-1.79 1.8-1.41-1.42zM12 4V1h-0v3h0zm0 22v-3h0v3h0zM4 12H1v0h3v0zm22 0h-3v0h3v0zM6.76 19.16l-1.42 1.42-1.79-1.8 1.41-1.41 1.8 1.79zm10.48 0l1.41 1.42 1.79-1.8-1.41-1.41-1.79 1.79zM12 8a4 4 0 100 8 4 4 0 000-8z"/></svg>
+            <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main id="home" class="hero section" role="main">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">프론트엔드 개발자</p>
+          <h1>안녕하세요, <strong>구심점</strong>입니다.<br />
+            모던하고 직관적인 웹을 만듭니다.</h1>
+          <p class="sub">사용자 경험을 우선하는 인터랙션과 성능 최적화에 관심이 많습니다.</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#projects">프로젝트 보기</a>
+            <a class="btn ghost" href="#contact">연락하기</a>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <p class="section-desc">최근에 진행한 작업들을 카드 형태로 정리했습니다.</p>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="thumb thumb-1" aria-hidden="true"></div>
+            <div class="card-body">
+              <h3>대시보드 웹앱</h3>
+              <p>차트와 테이블을 활용한 데이터 시각화 SPA. 접근성과 반응형을 고려했습니다.</p>
+              <ul class="tags">
+                <li>JavaScript</li>
+                <li>CSS Grid</li>
+                <li>API</li>
+              </ul>
+              <div class="card-actions">
+                <a href="#" class="card-link" aria-label="대시보드 웹앱 데모 보기">데모</a>
+                <a href="#" class="card-link" aria-label="대시보드 웹앱 코드 보기">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="thumb thumb-2" aria-hidden="true"></div>
+            <div class="card-body">
+              <h3>랜딩 페이지</h3>
+              <p>히어로 섹션, 기능 소개, 가격표가 포함된 고전환 랜딩 페이지 템플릿.</p>
+              <ul class="tags">
+                <li>HTML</li>
+                <li>SCSS</li>
+                <li>Animation</li>
+              </ul>
+              <div class="card-actions">
+                <a href="#" class="card-link" aria-label="랜딩 페이지 데모 보기">데모</a>
+                <a href="#" class="card-link" aria-label="랜딩 페이지 코드 보기">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="thumb thumb-3" aria-hidden="true"></div>
+            <div class="card-body">
+              <h3>컴포넌트 라이브러리</h3>
+              <p>버튼, 카드, 모달 등 재사용 가능한 UI 컴포넌트를 제작했습니다.</p>
+              <ul class="tags">
+                <li>TypeScript</li>
+                <li>Accessibility</li>
+                <li>Storybook</li>
+              </ul>
+              <div class="card-actions">
+                <a href="#" class="card-link" aria-label="컴포넌트 라이브러리 문서 보기">문서</a>
+                <a href="#" class="card-link" aria-label="컴포넌트 라이브러리 코드 보기">GitHub</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title">Contact</h2>
+        <p class="section-desc">프로젝트 제안이나 협업 문의를 환영합니다.</p>
+
+        <form id="contact-form" class="contact-form" novalidate aria-describedby="form-status">
+          <div class="form-row">
+            <label for="name">이름</label>
+            <input id="name" name="name" type="text" placeholder="구심점" required />
+            <small class="error" id="error-name"></small>
+          </div>
+
+          <div class="form-row">
+            <label for="email">이메일</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required />
+            <small class="error" id="error-email"></small>
+          </div>
+
+          <div class="form-row">
+            <label for="message">메시지</label>
+            <textarea id="message" name="message" rows="6" placeholder="안녕하세요..." required></textarea>
+            <small class="error" id="error-message"></small>
+          </div>
+
+          <button type="submit" class="btn primary" id="submit-btn">메시지 보내기</button>
+          <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <p>© 2025 구심점. All rights reserved.</p>
+        <div class="social">
+          <a href="#" aria-label="GitHub">GitHub</a>
+          <a href="#" aria-label="LinkedIn">LinkedIn</a>
+          <a href="#" aria-label="Email">Email</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+  </html>
+
+

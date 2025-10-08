@@ -20,7 +20,8 @@ ul[role='list'], ol[role='list'] { list-style: none; }
   --shadow: 0 8px 30px rgba(0,0,0,.25);
   --radius: 14px;
   --radius-sm: 10px;
-  --hero-image: url('https://images.unsplash.com/photo-1522199710521-72d69614c702?q=80&w=2400&auto=format&fit=crop');
+  /* Frontend developer themed image */
+  --hero-image: url('https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=2400&auto=format&fit=crop');
 }
 
 @media (prefers-color-scheme: light) {
@@ -160,6 +161,8 @@ body {
 @media (max-width: 720px) { .projects-grid { grid-template-columns: 1fr; } }
 @media (min-width: 721px) and (max-width: 1040px) { .projects-grid { grid-template-columns: repeat(6, 1fr); } }
 
+#projects .section-title { color: #000; }
+
 .project-card { grid-column: span 4; background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); overflow: clip; box-shadow: var(--shadow); display: flex; flex-direction: column; }
 @media (max-width: 1040px) { .project-card { grid-column: span 6; } }
 @media (max-width: 720px) { .project-card { grid-column: span 1; } }
@@ -194,6 +197,17 @@ body {
 .form-row input:focus, .form-row textarea:focus { outline: 2px solid color-mix(in oklab, var(--primary), white 20%); outline-offset: 2px; }
 .error { color: #ff6b6b; min-height: 1em; }
 .form-status { margin-top: 6px; color: var(--muted); }
+
+/* Contact section: dark background with local color overrides for readability */
+#contact {
+  /* locally darken background across themes */
+  background: color-mix(in oklab, var(--bg), black 22%);
+  /* ensure legible colors within the section */
+  --text: #e7ecff;
+  --muted: #a7b0d6;
+  --bg-elev: #121833;
+  --border: color-mix(in oklab, var(--text), transparent 85%);
+}
 
 /* ---------- Footer ---------- */
 .site-footer { padding: 40px 0; border-top: 1px solid var(--border); background: color-mix(in oklab, var(--bg), transparent 10%); }
